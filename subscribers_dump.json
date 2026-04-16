@@ -1,0 +1,3013 @@
+[
+  {
+    "_id": "69e0477abe7f4060658563b1",
+    "ambr": {
+      "downlink": {
+        "value": 1,
+        "unit": 3
+      },
+      "uplink": {
+        "value": 1,
+        "unit": 3
+      }
+    },
+    "schema_version": 1,
+    "msisdn": [
+      "10002"
+    ],
+    "imeisv": [],
+    "mme_host": [],
+    "mme_realm": [],
+    "purge_flag": [],
+    "access_restriction_data": 32,
+    "subscriber_status": 0,
+    "operator_determined_barring": 0,
+    "network_access_mode": 0,
+    "subscribed_rau_tau_timer": 12,
+    "imsi": "001010000010002",
+    "security": {
+      "k": "A5CC3E6774BDD4E802EA4FA0452754A8",
+      "amf": "8000",
+      "op": null,
+      "opc": "676D3E9F15070155C4E42DDD33D9ED70"
+    },
+    "slice": [
+      {
+        "_id": "69e0477abe7f4060658563b2",
+        "sst": 1,
+        "default_indicator": true,
+        "session": [
+          {
+            "qos": {
+              "arp": {
+                "priority_level": 8,
+                "pre_emption_capability": 1,
+                "pre_emption_vulnerability": 1
+              },
+              "index": 9
+            },
+            "ambr": {
+              "downlink": {
+                "value": 1,
+                "unit": 3
+              },
+              "uplink": {
+                "value": 1,
+                "unit": 3
+              }
+            },
+            "_id": "69e0477abe7f4060658563b3",
+            "name": "internet",
+            "type": 3,
+            "pcc_rule": []
+          },
+          {
+            "qos": {
+              "arp": {
+                "priority_level": 1,
+                "pre_emption_capability": 1,
+                "pre_emption_vulnerability": 1
+              },
+              "index": 5
+            },
+            "ambr": {
+              "downlink": {
+                "value": 3580,
+                "unit": 1
+              },
+              "uplink": {
+                "value": 1530,
+                "unit": 1
+              }
+            },
+            "_id": "69e0477abe7f4060658563b4",
+            "name": "ims",
+            "type": 3,
+            "pcc_rule": [
+              {
+                "qos": {
+                  "arp": {
+                    "priority_level": 2,
+                    "pre_emption_capability": 2,
+                    "pre_emption_vulnerability": 2
+                  },
+                  "mbr": {
+                    "downlink": {
+                      "value": 128,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 128,
+                      "unit": 1
+                    }
+                  },
+                  "gbr": {
+                    "downlink": {
+                      "value": 128,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 128,
+                      "unit": 1
+                    }
+                  },
+                  "index": 1
+                },
+                "_id": "69e0477abe7f4060658563b5",
+                "flow": []
+              },
+              {
+                "qos": {
+                  "arp": {
+                    "priority_level": 4,
+                    "pre_emption_capability": 2,
+                    "pre_emption_vulnerability": 2
+                  },
+                  "mbr": {
+                    "downlink": {
+                      "value": 812,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 812,
+                      "unit": 1
+                    }
+                  },
+                  "gbr": {
+                    "downlink": {
+                      "value": 812,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 812,
+                      "unit": 1
+                    }
+                  },
+                  "index": 2
+                },
+                "_id": "69e0477abe7f4060658563b6",
+                "flow": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "69e0477a1a6c3b5f6f8563b1",
+    "ambr": {
+      "downlink": {
+        "value": 1,
+        "unit": 3
+      },
+      "uplink": {
+        "value": 1,
+        "unit": 3
+      }
+    },
+    "schema_version": 1,
+    "msisdn": [
+      "10003"
+    ],
+    "imeisv": [],
+    "mme_host": [],
+    "mme_realm": [],
+    "purge_flag": [],
+    "access_restriction_data": 32,
+    "subscriber_status": 0,
+    "operator_determined_barring": 0,
+    "network_access_mode": 0,
+    "subscribed_rau_tau_timer": 12,
+    "imsi": "001010000010003",
+    "security": {
+      "k": "153FDCD0D2B23D76D20571C7EE34A8F6",
+      "amf": "8000",
+      "op": null,
+      "opc": "F99EE5821A6BDF2D03F8423FDED97B12"
+    },
+    "slice": [
+      {
+        "_id": "69e0477a1a6c3b5f6f8563b2",
+        "sst": 1,
+        "default_indicator": true,
+        "session": [
+          {
+            "qos": {
+              "arp": {
+                "priority_level": 8,
+                "pre_emption_capability": 1,
+                "pre_emption_vulnerability": 1
+              },
+              "index": 9
+            },
+            "ambr": {
+              "downlink": {
+                "value": 1,
+                "unit": 3
+              },
+              "uplink": {
+                "value": 1,
+                "unit": 3
+              }
+            },
+            "_id": "69e0477a1a6c3b5f6f8563b3",
+            "name": "internet",
+            "type": 3,
+            "pcc_rule": []
+          },
+          {
+            "qos": {
+              "arp": {
+                "priority_level": 1,
+                "pre_emption_capability": 1,
+                "pre_emption_vulnerability": 1
+              },
+              "index": 5
+            },
+            "ambr": {
+              "downlink": {
+                "value": 3580,
+                "unit": 1
+              },
+              "uplink": {
+                "value": 1530,
+                "unit": 1
+              }
+            },
+            "_id": "69e0477a1a6c3b5f6f8563b4",
+            "name": "ims",
+            "type": 3,
+            "pcc_rule": [
+              {
+                "qos": {
+                  "arp": {
+                    "priority_level": 2,
+                    "pre_emption_capability": 2,
+                    "pre_emption_vulnerability": 2
+                  },
+                  "mbr": {
+                    "downlink": {
+                      "value": 128,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 128,
+                      "unit": 1
+                    }
+                  },
+                  "gbr": {
+                    "downlink": {
+                      "value": 128,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 128,
+                      "unit": 1
+                    }
+                  },
+                  "index": 1
+                },
+                "_id": "69e0477a1a6c3b5f6f8563b5",
+                "flow": []
+              },
+              {
+                "qos": {
+                  "arp": {
+                    "priority_level": 4,
+                    "pre_emption_capability": 2,
+                    "pre_emption_vulnerability": 2
+                  },
+                  "mbr": {
+                    "downlink": {
+                      "value": 812,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 812,
+                      "unit": 1
+                    }
+                  },
+                  "gbr": {
+                    "downlink": {
+                      "value": 812,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 812,
+                      "unit": 1
+                    }
+                  },
+                  "index": 2
+                },
+                "_id": "69e0477a1a6c3b5f6f8563b6",
+                "flow": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "69e0477be2d85cb4258563b1",
+    "ambr": {
+      "downlink": {
+        "value": 1,
+        "unit": 3
+      },
+      "uplink": {
+        "value": 1,
+        "unit": 3
+      }
+    },
+    "schema_version": 1,
+    "msisdn": [
+      "10004"
+    ],
+    "imeisv": [],
+    "mme_host": [],
+    "mme_realm": [],
+    "purge_flag": [],
+    "access_restriction_data": 32,
+    "subscriber_status": 0,
+    "operator_determined_barring": 0,
+    "network_access_mode": 0,
+    "subscribed_rau_tau_timer": 12,
+    "imsi": "001010000010004",
+    "security": {
+      "k": "ABD83D51C7DC5182AC5AAAD89A22D7E2",
+      "amf": "8000",
+      "op": null,
+      "opc": "67F145874D0963F5B290EED388F50477"
+    },
+    "slice": [
+      {
+        "_id": "69e0477be2d85cb4258563b2",
+        "sst": 1,
+        "default_indicator": true,
+        "session": [
+          {
+            "qos": {
+              "arp": {
+                "priority_level": 8,
+                "pre_emption_capability": 1,
+                "pre_emption_vulnerability": 1
+              },
+              "index": 9
+            },
+            "ambr": {
+              "downlink": {
+                "value": 1,
+                "unit": 3
+              },
+              "uplink": {
+                "value": 1,
+                "unit": 3
+              }
+            },
+            "_id": "69e0477be2d85cb4258563b3",
+            "name": "internet",
+            "type": 3,
+            "pcc_rule": []
+          },
+          {
+            "qos": {
+              "arp": {
+                "priority_level": 1,
+                "pre_emption_capability": 1,
+                "pre_emption_vulnerability": 1
+              },
+              "index": 5
+            },
+            "ambr": {
+              "downlink": {
+                "value": 3580,
+                "unit": 1
+              },
+              "uplink": {
+                "value": 1530,
+                "unit": 1
+              }
+            },
+            "_id": "69e0477be2d85cb4258563b4",
+            "name": "ims",
+            "type": 3,
+            "pcc_rule": [
+              {
+                "qos": {
+                  "arp": {
+                    "priority_level": 2,
+                    "pre_emption_capability": 2,
+                    "pre_emption_vulnerability": 2
+                  },
+                  "mbr": {
+                    "downlink": {
+                      "value": 128,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 128,
+                      "unit": 1
+                    }
+                  },
+                  "gbr": {
+                    "downlink": {
+                      "value": 128,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 128,
+                      "unit": 1
+                    }
+                  },
+                  "index": 1
+                },
+                "_id": "69e0477be2d85cb4258563b5",
+                "flow": []
+              },
+              {
+                "qos": {
+                  "arp": {
+                    "priority_level": 4,
+                    "pre_emption_capability": 2,
+                    "pre_emption_vulnerability": 2
+                  },
+                  "mbr": {
+                    "downlink": {
+                      "value": 812,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 812,
+                      "unit": 1
+                    }
+                  },
+                  "gbr": {
+                    "downlink": {
+                      "value": 812,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 812,
+                      "unit": 1
+                    }
+                  },
+                  "index": 2
+                },
+                "_id": "69e0477be2d85cb4258563b6",
+                "flow": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "69e0477b82066fe00d8563b1",
+    "ambr": {
+      "downlink": {
+        "value": 1,
+        "unit": 3
+      },
+      "uplink": {
+        "value": 1,
+        "unit": 3
+      }
+    },
+    "schema_version": 1,
+    "msisdn": [
+      "10005"
+    ],
+    "imeisv": [],
+    "mme_host": [],
+    "mme_realm": [],
+    "purge_flag": [],
+    "access_restriction_data": 32,
+    "subscriber_status": 0,
+    "operator_determined_barring": 0,
+    "network_access_mode": 0,
+    "subscribed_rau_tau_timer": 12,
+    "imsi": "001010000010005",
+    "security": {
+      "k": "217887AF2FDCB35734DB6628FA3DCDD5",
+      "amf": "8000",
+      "op": null,
+      "opc": "F80584C131FC8BBD90D3C9F3A4A24BDB"
+    },
+    "slice": [
+      {
+        "_id": "69e0477b82066fe00d8563b2",
+        "sst": 1,
+        "default_indicator": true,
+        "session": [
+          {
+            "qos": {
+              "arp": {
+                "priority_level": 8,
+                "pre_emption_capability": 1,
+                "pre_emption_vulnerability": 1
+              },
+              "index": 9
+            },
+            "ambr": {
+              "downlink": {
+                "value": 1,
+                "unit": 3
+              },
+              "uplink": {
+                "value": 1,
+                "unit": 3
+              }
+            },
+            "_id": "69e0477b82066fe00d8563b3",
+            "name": "internet",
+            "type": 3,
+            "pcc_rule": []
+          },
+          {
+            "qos": {
+              "arp": {
+                "priority_level": 1,
+                "pre_emption_capability": 1,
+                "pre_emption_vulnerability": 1
+              },
+              "index": 5
+            },
+            "ambr": {
+              "downlink": {
+                "value": 3580,
+                "unit": 1
+              },
+              "uplink": {
+                "value": 1530,
+                "unit": 1
+              }
+            },
+            "_id": "69e0477b82066fe00d8563b4",
+            "name": "ims",
+            "type": 3,
+            "pcc_rule": [
+              {
+                "qos": {
+                  "arp": {
+                    "priority_level": 2,
+                    "pre_emption_capability": 2,
+                    "pre_emption_vulnerability": 2
+                  },
+                  "mbr": {
+                    "downlink": {
+                      "value": 128,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 128,
+                      "unit": 1
+                    }
+                  },
+                  "gbr": {
+                    "downlink": {
+                      "value": 128,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 128,
+                      "unit": 1
+                    }
+                  },
+                  "index": 1
+                },
+                "_id": "69e0477b82066fe00d8563b5",
+                "flow": []
+              },
+              {
+                "qos": {
+                  "arp": {
+                    "priority_level": 4,
+                    "pre_emption_capability": 2,
+                    "pre_emption_vulnerability": 2
+                  },
+                  "mbr": {
+                    "downlink": {
+                      "value": 812,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 812,
+                      "unit": 1
+                    }
+                  },
+                  "gbr": {
+                    "downlink": {
+                      "value": 812,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 812,
+                      "unit": 1
+                    }
+                  },
+                  "index": 2
+                },
+                "_id": "69e0477b82066fe00d8563b6",
+                "flow": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "69e0477c65fdeb857b8563b1",
+    "ambr": {
+      "downlink": {
+        "value": 1,
+        "unit": 3
+      },
+      "uplink": {
+        "value": 1,
+        "unit": 3
+      }
+    },
+    "schema_version": 1,
+    "msisdn": [
+      "10006"
+    ],
+    "imeisv": [],
+    "mme_host": [],
+    "mme_realm": [],
+    "purge_flag": [],
+    "access_restriction_data": 32,
+    "subscriber_status": 0,
+    "operator_determined_barring": 0,
+    "network_access_mode": 0,
+    "subscribed_rau_tau_timer": 12,
+    "imsi": "001010000010006",
+    "security": {
+      "k": "5782334C5059954EDDB157C86139B325",
+      "amf": "8000",
+      "op": null,
+      "opc": "353119E18B5971955FC8E2873FAA0835"
+    },
+    "slice": [
+      {
+        "_id": "69e0477c65fdeb857b8563b2",
+        "sst": 1,
+        "default_indicator": true,
+        "session": [
+          {
+            "qos": {
+              "arp": {
+                "priority_level": 8,
+                "pre_emption_capability": 1,
+                "pre_emption_vulnerability": 1
+              },
+              "index": 9
+            },
+            "ambr": {
+              "downlink": {
+                "value": 1,
+                "unit": 3
+              },
+              "uplink": {
+                "value": 1,
+                "unit": 3
+              }
+            },
+            "_id": "69e0477c65fdeb857b8563b3",
+            "name": "internet",
+            "type": 3,
+            "pcc_rule": []
+          },
+          {
+            "qos": {
+              "arp": {
+                "priority_level": 1,
+                "pre_emption_capability": 1,
+                "pre_emption_vulnerability": 1
+              },
+              "index": 5
+            },
+            "ambr": {
+              "downlink": {
+                "value": 3580,
+                "unit": 1
+              },
+              "uplink": {
+                "value": 1530,
+                "unit": 1
+              }
+            },
+            "_id": "69e0477c65fdeb857b8563b4",
+            "name": "ims",
+            "type": 3,
+            "pcc_rule": [
+              {
+                "qos": {
+                  "arp": {
+                    "priority_level": 2,
+                    "pre_emption_capability": 2,
+                    "pre_emption_vulnerability": 2
+                  },
+                  "mbr": {
+                    "downlink": {
+                      "value": 128,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 128,
+                      "unit": 1
+                    }
+                  },
+                  "gbr": {
+                    "downlink": {
+                      "value": 128,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 128,
+                      "unit": 1
+                    }
+                  },
+                  "index": 1
+                },
+                "_id": "69e0477c65fdeb857b8563b5",
+                "flow": []
+              },
+              {
+                "qos": {
+                  "arp": {
+                    "priority_level": 4,
+                    "pre_emption_capability": 2,
+                    "pre_emption_vulnerability": 2
+                  },
+                  "mbr": {
+                    "downlink": {
+                      "value": 812,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 812,
+                      "unit": 1
+                    }
+                  },
+                  "gbr": {
+                    "downlink": {
+                      "value": 812,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 812,
+                      "unit": 1
+                    }
+                  },
+                  "index": 2
+                },
+                "_id": "69e0477c65fdeb857b8563b6",
+                "flow": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "69e0477c87f017479b8563b1",
+    "ambr": {
+      "downlink": {
+        "value": 1,
+        "unit": 3
+      },
+      "uplink": {
+        "value": 1,
+        "unit": 3
+      }
+    },
+    "schema_version": 1,
+    "msisdn": [
+      "10007"
+    ],
+    "imeisv": [],
+    "mme_host": [],
+    "mme_realm": [],
+    "purge_flag": [],
+    "access_restriction_data": 32,
+    "subscriber_status": 0,
+    "operator_determined_barring": 0,
+    "network_access_mode": 0,
+    "subscribed_rau_tau_timer": 12,
+    "imsi": "001010000010007",
+    "security": {
+      "k": "F4B77CEACCC01188F92D1FCFF358BEF5",
+      "amf": "8000",
+      "op": null,
+      "opc": "77780389095D7EF1CBF37AB6794EBF03"
+    },
+    "slice": [
+      {
+        "_id": "69e0477c87f017479b8563b2",
+        "sst": 1,
+        "default_indicator": true,
+        "session": [
+          {
+            "qos": {
+              "arp": {
+                "priority_level": 8,
+                "pre_emption_capability": 1,
+                "pre_emption_vulnerability": 1
+              },
+              "index": 9
+            },
+            "ambr": {
+              "downlink": {
+                "value": 1,
+                "unit": 3
+              },
+              "uplink": {
+                "value": 1,
+                "unit": 3
+              }
+            },
+            "_id": "69e0477c87f017479b8563b3",
+            "name": "internet",
+            "type": 3,
+            "pcc_rule": []
+          },
+          {
+            "qos": {
+              "arp": {
+                "priority_level": 1,
+                "pre_emption_capability": 1,
+                "pre_emption_vulnerability": 1
+              },
+              "index": 5
+            },
+            "ambr": {
+              "downlink": {
+                "value": 3580,
+                "unit": 1
+              },
+              "uplink": {
+                "value": 1530,
+                "unit": 1
+              }
+            },
+            "_id": "69e0477c87f017479b8563b4",
+            "name": "ims",
+            "type": 3,
+            "pcc_rule": [
+              {
+                "qos": {
+                  "arp": {
+                    "priority_level": 2,
+                    "pre_emption_capability": 2,
+                    "pre_emption_vulnerability": 2
+                  },
+                  "mbr": {
+                    "downlink": {
+                      "value": 128,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 128,
+                      "unit": 1
+                    }
+                  },
+                  "gbr": {
+                    "downlink": {
+                      "value": 128,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 128,
+                      "unit": 1
+                    }
+                  },
+                  "index": 1
+                },
+                "_id": "69e0477c87f017479b8563b5",
+                "flow": []
+              },
+              {
+                "qos": {
+                  "arp": {
+                    "priority_level": 4,
+                    "pre_emption_capability": 2,
+                    "pre_emption_vulnerability": 2
+                  },
+                  "mbr": {
+                    "downlink": {
+                      "value": 812,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 812,
+                      "unit": 1
+                    }
+                  },
+                  "gbr": {
+                    "downlink": {
+                      "value": 812,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 812,
+                      "unit": 1
+                    }
+                  },
+                  "index": 2
+                },
+                "_id": "69e0477c87f017479b8563b6",
+                "flow": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "69e0477db1b46f214a8563b1",
+    "ambr": {
+      "downlink": {
+        "value": 1,
+        "unit": 3
+      },
+      "uplink": {
+        "value": 1,
+        "unit": 3
+      }
+    },
+    "schema_version": 1,
+    "msisdn": [
+      "10008"
+    ],
+    "imeisv": [],
+    "mme_host": [],
+    "mme_realm": [],
+    "purge_flag": [],
+    "access_restriction_data": 32,
+    "subscriber_status": 0,
+    "operator_determined_barring": 0,
+    "network_access_mode": 0,
+    "subscribed_rau_tau_timer": 12,
+    "imsi": "001010000010008",
+    "security": {
+      "k": "77650A7B48355E955D2D8BC955D5E11F",
+      "amf": "8000",
+      "op": null,
+      "opc": "4AFF29F4CAF17423DB76C6BEE2B322A6"
+    },
+    "slice": [
+      {
+        "_id": "69e0477db1b46f214a8563b2",
+        "sst": 1,
+        "default_indicator": true,
+        "session": [
+          {
+            "qos": {
+              "arp": {
+                "priority_level": 8,
+                "pre_emption_capability": 1,
+                "pre_emption_vulnerability": 1
+              },
+              "index": 9
+            },
+            "ambr": {
+              "downlink": {
+                "value": 1,
+                "unit": 3
+              },
+              "uplink": {
+                "value": 1,
+                "unit": 3
+              }
+            },
+            "_id": "69e0477db1b46f214a8563b3",
+            "name": "internet",
+            "type": 3,
+            "pcc_rule": []
+          },
+          {
+            "qos": {
+              "arp": {
+                "priority_level": 1,
+                "pre_emption_capability": 1,
+                "pre_emption_vulnerability": 1
+              },
+              "index": 5
+            },
+            "ambr": {
+              "downlink": {
+                "value": 3580,
+                "unit": 1
+              },
+              "uplink": {
+                "value": 1530,
+                "unit": 1
+              }
+            },
+            "_id": "69e0477db1b46f214a8563b4",
+            "name": "ims",
+            "type": 3,
+            "pcc_rule": [
+              {
+                "qos": {
+                  "arp": {
+                    "priority_level": 2,
+                    "pre_emption_capability": 2,
+                    "pre_emption_vulnerability": 2
+                  },
+                  "mbr": {
+                    "downlink": {
+                      "value": 128,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 128,
+                      "unit": 1
+                    }
+                  },
+                  "gbr": {
+                    "downlink": {
+                      "value": 128,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 128,
+                      "unit": 1
+                    }
+                  },
+                  "index": 1
+                },
+                "_id": "69e0477db1b46f214a8563b5",
+                "flow": []
+              },
+              {
+                "qos": {
+                  "arp": {
+                    "priority_level": 4,
+                    "pre_emption_capability": 2,
+                    "pre_emption_vulnerability": 2
+                  },
+                  "mbr": {
+                    "downlink": {
+                      "value": 812,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 812,
+                      "unit": 1
+                    }
+                  },
+                  "gbr": {
+                    "downlink": {
+                      "value": 812,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 812,
+                      "unit": 1
+                    }
+                  },
+                  "index": 2
+                },
+                "_id": "69e0477db1b46f214a8563b6",
+                "flow": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "69e0477dd3219f3ed38563b1",
+    "ambr": {
+      "downlink": {
+        "value": 1,
+        "unit": 3
+      },
+      "uplink": {
+        "value": 1,
+        "unit": 3
+      }
+    },
+    "schema_version": 1,
+    "msisdn": [
+      "10009"
+    ],
+    "imeisv": [],
+    "mme_host": [],
+    "mme_realm": [],
+    "purge_flag": [],
+    "access_restriction_data": 32,
+    "subscriber_status": 0,
+    "operator_determined_barring": 0,
+    "network_access_mode": 0,
+    "subscribed_rau_tau_timer": 12,
+    "imsi": "001010000010009",
+    "security": {
+      "k": "186C9DA2465033744EB121C5D686A014",
+      "amf": "8000",
+      "op": null,
+      "opc": "035B10D8F2F83DEA4B53B039DB4E0A6F"
+    },
+    "slice": [
+      {
+        "_id": "69e0477dd3219f3ed38563b2",
+        "sst": 1,
+        "default_indicator": true,
+        "session": [
+          {
+            "qos": {
+              "arp": {
+                "priority_level": 8,
+                "pre_emption_capability": 1,
+                "pre_emption_vulnerability": 1
+              },
+              "index": 9
+            },
+            "ambr": {
+              "downlink": {
+                "value": 1,
+                "unit": 3
+              },
+              "uplink": {
+                "value": 1,
+                "unit": 3
+              }
+            },
+            "_id": "69e0477dd3219f3ed38563b3",
+            "name": "internet",
+            "type": 3,
+            "pcc_rule": []
+          },
+          {
+            "qos": {
+              "arp": {
+                "priority_level": 1,
+                "pre_emption_capability": 1,
+                "pre_emption_vulnerability": 1
+              },
+              "index": 5
+            },
+            "ambr": {
+              "downlink": {
+                "value": 3580,
+                "unit": 1
+              },
+              "uplink": {
+                "value": 1530,
+                "unit": 1
+              }
+            },
+            "_id": "69e0477dd3219f3ed38563b4",
+            "name": "ims",
+            "type": 3,
+            "pcc_rule": [
+              {
+                "qos": {
+                  "arp": {
+                    "priority_level": 2,
+                    "pre_emption_capability": 2,
+                    "pre_emption_vulnerability": 2
+                  },
+                  "mbr": {
+                    "downlink": {
+                      "value": 128,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 128,
+                      "unit": 1
+                    }
+                  },
+                  "gbr": {
+                    "downlink": {
+                      "value": 128,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 128,
+                      "unit": 1
+                    }
+                  },
+                  "index": 1
+                },
+                "_id": "69e0477dd3219f3ed38563b5",
+                "flow": []
+              },
+              {
+                "qos": {
+                  "arp": {
+                    "priority_level": 4,
+                    "pre_emption_capability": 2,
+                    "pre_emption_vulnerability": 2
+                  },
+                  "mbr": {
+                    "downlink": {
+                      "value": 812,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 812,
+                      "unit": 1
+                    }
+                  },
+                  "gbr": {
+                    "downlink": {
+                      "value": 812,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 812,
+                      "unit": 1
+                    }
+                  },
+                  "index": 2
+                },
+                "_id": "69e0477dd3219f3ed38563b6",
+                "flow": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "69e0477dc2cd5f98a98563b1",
+    "ambr": {
+      "downlink": {
+        "value": 1,
+        "unit": 3
+      },
+      "uplink": {
+        "value": 1,
+        "unit": 3
+      }
+    },
+    "schema_version": 1,
+    "msisdn": [
+      "10010"
+    ],
+    "imeisv": [],
+    "mme_host": [],
+    "mme_realm": [],
+    "purge_flag": [],
+    "access_restriction_data": 32,
+    "subscriber_status": 0,
+    "operator_determined_barring": 0,
+    "network_access_mode": 0,
+    "subscribed_rau_tau_timer": 12,
+    "imsi": "001010000010010",
+    "security": {
+      "k": "60708BDDF6326C6BFA8037B1102142C1",
+      "amf": "8000",
+      "op": null,
+      "opc": "4BA3082D54CC63289EF2CCE378370629"
+    },
+    "slice": [
+      {
+        "_id": "69e0477dc2cd5f98a98563b2",
+        "sst": 1,
+        "default_indicator": true,
+        "session": [
+          {
+            "qos": {
+              "arp": {
+                "priority_level": 8,
+                "pre_emption_capability": 1,
+                "pre_emption_vulnerability": 1
+              },
+              "index": 9
+            },
+            "ambr": {
+              "downlink": {
+                "value": 1,
+                "unit": 3
+              },
+              "uplink": {
+                "value": 1,
+                "unit": 3
+              }
+            },
+            "_id": "69e0477dc2cd5f98a98563b3",
+            "name": "internet",
+            "type": 3,
+            "pcc_rule": []
+          },
+          {
+            "qos": {
+              "arp": {
+                "priority_level": 1,
+                "pre_emption_capability": 1,
+                "pre_emption_vulnerability": 1
+              },
+              "index": 5
+            },
+            "ambr": {
+              "downlink": {
+                "value": 3580,
+                "unit": 1
+              },
+              "uplink": {
+                "value": 1530,
+                "unit": 1
+              }
+            },
+            "_id": "69e0477dc2cd5f98a98563b4",
+            "name": "ims",
+            "type": 3,
+            "pcc_rule": [
+              {
+                "qos": {
+                  "arp": {
+                    "priority_level": 2,
+                    "pre_emption_capability": 2,
+                    "pre_emption_vulnerability": 2
+                  },
+                  "mbr": {
+                    "downlink": {
+                      "value": 128,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 128,
+                      "unit": 1
+                    }
+                  },
+                  "gbr": {
+                    "downlink": {
+                      "value": 128,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 128,
+                      "unit": 1
+                    }
+                  },
+                  "index": 1
+                },
+                "_id": "69e0477dc2cd5f98a98563b5",
+                "flow": []
+              },
+              {
+                "qos": {
+                  "arp": {
+                    "priority_level": 4,
+                    "pre_emption_capability": 2,
+                    "pre_emption_vulnerability": 2
+                  },
+                  "mbr": {
+                    "downlink": {
+                      "value": 812,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 812,
+                      "unit": 1
+                    }
+                  },
+                  "gbr": {
+                    "downlink": {
+                      "value": 812,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 812,
+                      "unit": 1
+                    }
+                  },
+                  "index": 2
+                },
+                "_id": "69e0477dc2cd5f98a98563b6",
+                "flow": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "69e0477ea6d34986998563b1",
+    "ambr": {
+      "downlink": {
+        "value": 1,
+        "unit": 3
+      },
+      "uplink": {
+        "value": 1,
+        "unit": 3
+      }
+    },
+    "schema_version": 1,
+    "msisdn": [
+      "10011"
+    ],
+    "imeisv": [],
+    "mme_host": [],
+    "mme_realm": [],
+    "purge_flag": [],
+    "access_restriction_data": 32,
+    "subscriber_status": 0,
+    "operator_determined_barring": 0,
+    "network_access_mode": 0,
+    "subscribed_rau_tau_timer": 12,
+    "imsi": "001010000010011",
+    "security": {
+      "k": "21B711ECDD88FB0ACEAD1A5065A5ED5F",
+      "amf": "8000",
+      "op": null,
+      "opc": "5F521CF371827170E905828174F70307"
+    },
+    "slice": [
+      {
+        "_id": "69e0477ea6d34986998563b2",
+        "sst": 1,
+        "default_indicator": true,
+        "session": [
+          {
+            "qos": {
+              "arp": {
+                "priority_level": 8,
+                "pre_emption_capability": 1,
+                "pre_emption_vulnerability": 1
+              },
+              "index": 9
+            },
+            "ambr": {
+              "downlink": {
+                "value": 1,
+                "unit": 3
+              },
+              "uplink": {
+                "value": 1,
+                "unit": 3
+              }
+            },
+            "_id": "69e0477ea6d34986998563b3",
+            "name": "internet",
+            "type": 3,
+            "pcc_rule": []
+          },
+          {
+            "qos": {
+              "arp": {
+                "priority_level": 1,
+                "pre_emption_capability": 1,
+                "pre_emption_vulnerability": 1
+              },
+              "index": 5
+            },
+            "ambr": {
+              "downlink": {
+                "value": 3580,
+                "unit": 1
+              },
+              "uplink": {
+                "value": 1530,
+                "unit": 1
+              }
+            },
+            "_id": "69e0477ea6d34986998563b4",
+            "name": "ims",
+            "type": 3,
+            "pcc_rule": [
+              {
+                "qos": {
+                  "arp": {
+                    "priority_level": 2,
+                    "pre_emption_capability": 2,
+                    "pre_emption_vulnerability": 2
+                  },
+                  "mbr": {
+                    "downlink": {
+                      "value": 128,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 128,
+                      "unit": 1
+                    }
+                  },
+                  "gbr": {
+                    "downlink": {
+                      "value": 128,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 128,
+                      "unit": 1
+                    }
+                  },
+                  "index": 1
+                },
+                "_id": "69e0477ea6d34986998563b5",
+                "flow": []
+              },
+              {
+                "qos": {
+                  "arp": {
+                    "priority_level": 4,
+                    "pre_emption_capability": 2,
+                    "pre_emption_vulnerability": 2
+                  },
+                  "mbr": {
+                    "downlink": {
+                      "value": 812,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 812,
+                      "unit": 1
+                    }
+                  },
+                  "gbr": {
+                    "downlink": {
+                      "value": 812,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 812,
+                      "unit": 1
+                    }
+                  },
+                  "index": 2
+                },
+                "_id": "69e0477ea6d34986998563b6",
+                "flow": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "69e0477eba425334b08563b1",
+    "ambr": {
+      "downlink": {
+        "value": 1,
+        "unit": 3
+      },
+      "uplink": {
+        "value": 1,
+        "unit": 3
+      }
+    },
+    "schema_version": 1,
+    "msisdn": [
+      "10012"
+    ],
+    "imeisv": [],
+    "mme_host": [],
+    "mme_realm": [],
+    "purge_flag": [],
+    "access_restriction_data": 32,
+    "subscriber_status": 0,
+    "operator_determined_barring": 0,
+    "network_access_mode": 0,
+    "subscribed_rau_tau_timer": 12,
+    "imsi": "001010000010012",
+    "security": {
+      "k": "A9F1353840A2537D0184FE63F69BF173",
+      "amf": "8000",
+      "op": null,
+      "opc": "8846E90976FFFD5E00EB8E3AFA2A6957"
+    },
+    "slice": [
+      {
+        "_id": "69e0477eba425334b08563b2",
+        "sst": 1,
+        "default_indicator": true,
+        "session": [
+          {
+            "qos": {
+              "arp": {
+                "priority_level": 8,
+                "pre_emption_capability": 1,
+                "pre_emption_vulnerability": 1
+              },
+              "index": 9
+            },
+            "ambr": {
+              "downlink": {
+                "value": 1,
+                "unit": 3
+              },
+              "uplink": {
+                "value": 1,
+                "unit": 3
+              }
+            },
+            "_id": "69e0477eba425334b08563b3",
+            "name": "internet",
+            "type": 3,
+            "pcc_rule": []
+          },
+          {
+            "qos": {
+              "arp": {
+                "priority_level": 1,
+                "pre_emption_capability": 1,
+                "pre_emption_vulnerability": 1
+              },
+              "index": 5
+            },
+            "ambr": {
+              "downlink": {
+                "value": 3580,
+                "unit": 1
+              },
+              "uplink": {
+                "value": 1530,
+                "unit": 1
+              }
+            },
+            "_id": "69e0477eba425334b08563b4",
+            "name": "ims",
+            "type": 3,
+            "pcc_rule": [
+              {
+                "qos": {
+                  "arp": {
+                    "priority_level": 2,
+                    "pre_emption_capability": 2,
+                    "pre_emption_vulnerability": 2
+                  },
+                  "mbr": {
+                    "downlink": {
+                      "value": 128,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 128,
+                      "unit": 1
+                    }
+                  },
+                  "gbr": {
+                    "downlink": {
+                      "value": 128,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 128,
+                      "unit": 1
+                    }
+                  },
+                  "index": 1
+                },
+                "_id": "69e0477eba425334b08563b5",
+                "flow": []
+              },
+              {
+                "qos": {
+                  "arp": {
+                    "priority_level": 4,
+                    "pre_emption_capability": 2,
+                    "pre_emption_vulnerability": 2
+                  },
+                  "mbr": {
+                    "downlink": {
+                      "value": 812,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 812,
+                      "unit": 1
+                    }
+                  },
+                  "gbr": {
+                    "downlink": {
+                      "value": 812,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 812,
+                      "unit": 1
+                    }
+                  },
+                  "index": 2
+                },
+                "_id": "69e0477eba425334b08563b6",
+                "flow": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "69e0477f98f9f7bca78563b1",
+    "ambr": {
+      "downlink": {
+        "value": 1,
+        "unit": 3
+      },
+      "uplink": {
+        "value": 1,
+        "unit": 3
+      }
+    },
+    "schema_version": 1,
+    "msisdn": [
+      "10013"
+    ],
+    "imeisv": [],
+    "mme_host": [],
+    "mme_realm": [],
+    "purge_flag": [],
+    "access_restriction_data": 32,
+    "subscriber_status": 0,
+    "operator_determined_barring": 0,
+    "network_access_mode": 0,
+    "subscribed_rau_tau_timer": 12,
+    "imsi": "001010000010013",
+    "security": {
+      "k": "9FAC18853B562FAF9F209220CD6F0C49",
+      "amf": "8000",
+      "op": null,
+      "opc": "1F76826FA18276917942D5E7F7FDD04B"
+    },
+    "slice": [
+      {
+        "_id": "69e0477f98f9f7bca78563b2",
+        "sst": 1,
+        "default_indicator": true,
+        "session": [
+          {
+            "qos": {
+              "arp": {
+                "priority_level": 8,
+                "pre_emption_capability": 1,
+                "pre_emption_vulnerability": 1
+              },
+              "index": 9
+            },
+            "ambr": {
+              "downlink": {
+                "value": 1,
+                "unit": 3
+              },
+              "uplink": {
+                "value": 1,
+                "unit": 3
+              }
+            },
+            "_id": "69e0477f98f9f7bca78563b3",
+            "name": "internet",
+            "type": 3,
+            "pcc_rule": []
+          },
+          {
+            "qos": {
+              "arp": {
+                "priority_level": 1,
+                "pre_emption_capability": 1,
+                "pre_emption_vulnerability": 1
+              },
+              "index": 5
+            },
+            "ambr": {
+              "downlink": {
+                "value": 3580,
+                "unit": 1
+              },
+              "uplink": {
+                "value": 1530,
+                "unit": 1
+              }
+            },
+            "_id": "69e0477f98f9f7bca78563b4",
+            "name": "ims",
+            "type": 3,
+            "pcc_rule": [
+              {
+                "qos": {
+                  "arp": {
+                    "priority_level": 2,
+                    "pre_emption_capability": 2,
+                    "pre_emption_vulnerability": 2
+                  },
+                  "mbr": {
+                    "downlink": {
+                      "value": 128,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 128,
+                      "unit": 1
+                    }
+                  },
+                  "gbr": {
+                    "downlink": {
+                      "value": 128,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 128,
+                      "unit": 1
+                    }
+                  },
+                  "index": 1
+                },
+                "_id": "69e0477f98f9f7bca78563b5",
+                "flow": []
+              },
+              {
+                "qos": {
+                  "arp": {
+                    "priority_level": 4,
+                    "pre_emption_capability": 2,
+                    "pre_emption_vulnerability": 2
+                  },
+                  "mbr": {
+                    "downlink": {
+                      "value": 812,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 812,
+                      "unit": 1
+                    }
+                  },
+                  "gbr": {
+                    "downlink": {
+                      "value": 812,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 812,
+                      "unit": 1
+                    }
+                  },
+                  "index": 2
+                },
+                "_id": "69e0477f98f9f7bca78563b6",
+                "flow": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "69e0477f660505fab88563b1",
+    "ambr": {
+      "downlink": {
+        "value": 1,
+        "unit": 3
+      },
+      "uplink": {
+        "value": 1,
+        "unit": 3
+      }
+    },
+    "schema_version": 1,
+    "msisdn": [
+      "10014"
+    ],
+    "imeisv": [],
+    "mme_host": [],
+    "mme_realm": [],
+    "purge_flag": [],
+    "access_restriction_data": 32,
+    "subscriber_status": 0,
+    "operator_determined_barring": 0,
+    "network_access_mode": 0,
+    "subscribed_rau_tau_timer": 12,
+    "imsi": "001010000010014",
+    "security": {
+      "k": "23902E60F93A036422402759FFF0275E",
+      "amf": "8000",
+      "op": null,
+      "opc": "9F604BC4276A8718072D55B70B209C63"
+    },
+    "slice": [
+      {
+        "_id": "69e0477f660505fab88563b2",
+        "sst": 1,
+        "default_indicator": true,
+        "session": [
+          {
+            "qos": {
+              "arp": {
+                "priority_level": 8,
+                "pre_emption_capability": 1,
+                "pre_emption_vulnerability": 1
+              },
+              "index": 9
+            },
+            "ambr": {
+              "downlink": {
+                "value": 1,
+                "unit": 3
+              },
+              "uplink": {
+                "value": 1,
+                "unit": 3
+              }
+            },
+            "_id": "69e0477f660505fab88563b3",
+            "name": "internet",
+            "type": 3,
+            "pcc_rule": []
+          },
+          {
+            "qos": {
+              "arp": {
+                "priority_level": 1,
+                "pre_emption_capability": 1,
+                "pre_emption_vulnerability": 1
+              },
+              "index": 5
+            },
+            "ambr": {
+              "downlink": {
+                "value": 3580,
+                "unit": 1
+              },
+              "uplink": {
+                "value": 1530,
+                "unit": 1
+              }
+            },
+            "_id": "69e0477f660505fab88563b4",
+            "name": "ims",
+            "type": 3,
+            "pcc_rule": [
+              {
+                "qos": {
+                  "arp": {
+                    "priority_level": 2,
+                    "pre_emption_capability": 2,
+                    "pre_emption_vulnerability": 2
+                  },
+                  "mbr": {
+                    "downlink": {
+                      "value": 128,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 128,
+                      "unit": 1
+                    }
+                  },
+                  "gbr": {
+                    "downlink": {
+                      "value": 128,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 128,
+                      "unit": 1
+                    }
+                  },
+                  "index": 1
+                },
+                "_id": "69e0477f660505fab88563b5",
+                "flow": []
+              },
+              {
+                "qos": {
+                  "arp": {
+                    "priority_level": 4,
+                    "pre_emption_capability": 2,
+                    "pre_emption_vulnerability": 2
+                  },
+                  "mbr": {
+                    "downlink": {
+                      "value": 812,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 812,
+                      "unit": 1
+                    }
+                  },
+                  "gbr": {
+                    "downlink": {
+                      "value": 812,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 812,
+                      "unit": 1
+                    }
+                  },
+                  "index": 2
+                },
+                "_id": "69e0477f660505fab88563b6",
+                "flow": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "69e0478086879f36a08563b1",
+    "ambr": {
+      "downlink": {
+        "value": 1,
+        "unit": 3
+      },
+      "uplink": {
+        "value": 1,
+        "unit": 3
+      }
+    },
+    "schema_version": 1,
+    "msisdn": [
+      "10015"
+    ],
+    "imeisv": [],
+    "mme_host": [],
+    "mme_realm": [],
+    "purge_flag": [],
+    "access_restriction_data": 32,
+    "subscriber_status": 0,
+    "operator_determined_barring": 0,
+    "network_access_mode": 0,
+    "subscribed_rau_tau_timer": 12,
+    "imsi": "001010000010015",
+    "security": {
+      "k": "C37442D65F7DFC441F78086FED28E3EE",
+      "amf": "8000",
+      "op": null,
+      "opc": "571A8CF0573B4865D208D68B3CC7125C"
+    },
+    "slice": [
+      {
+        "_id": "69e0478086879f36a08563b2",
+        "sst": 1,
+        "default_indicator": true,
+        "session": [
+          {
+            "qos": {
+              "arp": {
+                "priority_level": 8,
+                "pre_emption_capability": 1,
+                "pre_emption_vulnerability": 1
+              },
+              "index": 9
+            },
+            "ambr": {
+              "downlink": {
+                "value": 1,
+                "unit": 3
+              },
+              "uplink": {
+                "value": 1,
+                "unit": 3
+              }
+            },
+            "_id": "69e0478086879f36a08563b3",
+            "name": "internet",
+            "type": 3,
+            "pcc_rule": []
+          },
+          {
+            "qos": {
+              "arp": {
+                "priority_level": 1,
+                "pre_emption_capability": 1,
+                "pre_emption_vulnerability": 1
+              },
+              "index": 5
+            },
+            "ambr": {
+              "downlink": {
+                "value": 3580,
+                "unit": 1
+              },
+              "uplink": {
+                "value": 1530,
+                "unit": 1
+              }
+            },
+            "_id": "69e0478086879f36a08563b4",
+            "name": "ims",
+            "type": 3,
+            "pcc_rule": [
+              {
+                "qos": {
+                  "arp": {
+                    "priority_level": 2,
+                    "pre_emption_capability": 2,
+                    "pre_emption_vulnerability": 2
+                  },
+                  "mbr": {
+                    "downlink": {
+                      "value": 128,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 128,
+                      "unit": 1
+                    }
+                  },
+                  "gbr": {
+                    "downlink": {
+                      "value": 128,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 128,
+                      "unit": 1
+                    }
+                  },
+                  "index": 1
+                },
+                "_id": "69e0478086879f36a08563b5",
+                "flow": []
+              },
+              {
+                "qos": {
+                  "arp": {
+                    "priority_level": 4,
+                    "pre_emption_capability": 2,
+                    "pre_emption_vulnerability": 2
+                  },
+                  "mbr": {
+                    "downlink": {
+                      "value": 812,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 812,
+                      "unit": 1
+                    }
+                  },
+                  "gbr": {
+                    "downlink": {
+                      "value": 812,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 812,
+                      "unit": 1
+                    }
+                  },
+                  "index": 2
+                },
+                "_id": "69e0478086879f36a08563b6",
+                "flow": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "69e04780418cc2248d8563b1",
+    "ambr": {
+      "downlink": {
+        "value": 1,
+        "unit": 3
+      },
+      "uplink": {
+        "value": 1,
+        "unit": 3
+      }
+    },
+    "schema_version": 1,
+    "msisdn": [
+      "10016"
+    ],
+    "imeisv": [],
+    "mme_host": [],
+    "mme_realm": [],
+    "purge_flag": [],
+    "access_restriction_data": 32,
+    "subscriber_status": 0,
+    "operator_determined_barring": 0,
+    "network_access_mode": 0,
+    "subscribed_rau_tau_timer": 12,
+    "imsi": "001010000010016",
+    "security": {
+      "k": "62B54E105F224799EA90E1029F8D6C5F",
+      "amf": "8000",
+      "op": null,
+      "opc": "6791D6A30E9958EE4ABB616D1A7B3201"
+    },
+    "slice": [
+      {
+        "_id": "69e04780418cc2248d8563b2",
+        "sst": 1,
+        "default_indicator": true,
+        "session": [
+          {
+            "qos": {
+              "arp": {
+                "priority_level": 8,
+                "pre_emption_capability": 1,
+                "pre_emption_vulnerability": 1
+              },
+              "index": 9
+            },
+            "ambr": {
+              "downlink": {
+                "value": 1,
+                "unit": 3
+              },
+              "uplink": {
+                "value": 1,
+                "unit": 3
+              }
+            },
+            "_id": "69e04780418cc2248d8563b3",
+            "name": "internet",
+            "type": 3,
+            "pcc_rule": []
+          },
+          {
+            "qos": {
+              "arp": {
+                "priority_level": 1,
+                "pre_emption_capability": 1,
+                "pre_emption_vulnerability": 1
+              },
+              "index": 5
+            },
+            "ambr": {
+              "downlink": {
+                "value": 3580,
+                "unit": 1
+              },
+              "uplink": {
+                "value": 1530,
+                "unit": 1
+              }
+            },
+            "_id": "69e04780418cc2248d8563b4",
+            "name": "ims",
+            "type": 3,
+            "pcc_rule": [
+              {
+                "qos": {
+                  "arp": {
+                    "priority_level": 2,
+                    "pre_emption_capability": 2,
+                    "pre_emption_vulnerability": 2
+                  },
+                  "mbr": {
+                    "downlink": {
+                      "value": 128,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 128,
+                      "unit": 1
+                    }
+                  },
+                  "gbr": {
+                    "downlink": {
+                      "value": 128,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 128,
+                      "unit": 1
+                    }
+                  },
+                  "index": 1
+                },
+                "_id": "69e04780418cc2248d8563b5",
+                "flow": []
+              },
+              {
+                "qos": {
+                  "arp": {
+                    "priority_level": 4,
+                    "pre_emption_capability": 2,
+                    "pre_emption_vulnerability": 2
+                  },
+                  "mbr": {
+                    "downlink": {
+                      "value": 812,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 812,
+                      "unit": 1
+                    }
+                  },
+                  "gbr": {
+                    "downlink": {
+                      "value": 812,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 812,
+                      "unit": 1
+                    }
+                  },
+                  "index": 2
+                },
+                "_id": "69e04780418cc2248d8563b6",
+                "flow": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "69e04781fe3d827e948563b1",
+    "ambr": {
+      "downlink": {
+        "value": 1,
+        "unit": 3
+      },
+      "uplink": {
+        "value": 1,
+        "unit": 3
+      }
+    },
+    "schema_version": 1,
+    "msisdn": [
+      "10017"
+    ],
+    "imeisv": [],
+    "mme_host": [],
+    "mme_realm": [],
+    "purge_flag": [],
+    "access_restriction_data": 32,
+    "subscriber_status": 0,
+    "operator_determined_barring": 0,
+    "network_access_mode": 0,
+    "subscribed_rau_tau_timer": 12,
+    "imsi": "001010000010017",
+    "security": {
+      "k": "D9555A8C944DB5F239E4CB72A1877561",
+      "amf": "8000",
+      "op": null,
+      "opc": "551F2B078F6D5DFE773332C3B233CACE"
+    },
+    "slice": [
+      {
+        "_id": "69e04781fe3d827e948563b2",
+        "sst": 1,
+        "default_indicator": true,
+        "session": [
+          {
+            "qos": {
+              "arp": {
+                "priority_level": 8,
+                "pre_emption_capability": 1,
+                "pre_emption_vulnerability": 1
+              },
+              "index": 9
+            },
+            "ambr": {
+              "downlink": {
+                "value": 1,
+                "unit": 3
+              },
+              "uplink": {
+                "value": 1,
+                "unit": 3
+              }
+            },
+            "_id": "69e04781fe3d827e948563b3",
+            "name": "internet",
+            "type": 3,
+            "pcc_rule": []
+          },
+          {
+            "qos": {
+              "arp": {
+                "priority_level": 1,
+                "pre_emption_capability": 1,
+                "pre_emption_vulnerability": 1
+              },
+              "index": 5
+            },
+            "ambr": {
+              "downlink": {
+                "value": 3580,
+                "unit": 1
+              },
+              "uplink": {
+                "value": 1530,
+                "unit": 1
+              }
+            },
+            "_id": "69e04781fe3d827e948563b4",
+            "name": "ims",
+            "type": 3,
+            "pcc_rule": [
+              {
+                "qos": {
+                  "arp": {
+                    "priority_level": 2,
+                    "pre_emption_capability": 2,
+                    "pre_emption_vulnerability": 2
+                  },
+                  "mbr": {
+                    "downlink": {
+                      "value": 128,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 128,
+                      "unit": 1
+                    }
+                  },
+                  "gbr": {
+                    "downlink": {
+                      "value": 128,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 128,
+                      "unit": 1
+                    }
+                  },
+                  "index": 1
+                },
+                "_id": "69e04781fe3d827e948563b5",
+                "flow": []
+              },
+              {
+                "qos": {
+                  "arp": {
+                    "priority_level": 4,
+                    "pre_emption_capability": 2,
+                    "pre_emption_vulnerability": 2
+                  },
+                  "mbr": {
+                    "downlink": {
+                      "value": 812,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 812,
+                      "unit": 1
+                    }
+                  },
+                  "gbr": {
+                    "downlink": {
+                      "value": 812,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 812,
+                      "unit": 1
+                    }
+                  },
+                  "index": 2
+                },
+                "_id": "69e04781fe3d827e948563b6",
+                "flow": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "69e04781d8952b69198563b1",
+    "ambr": {
+      "downlink": {
+        "value": 1,
+        "unit": 3
+      },
+      "uplink": {
+        "value": 1,
+        "unit": 3
+      }
+    },
+    "schema_version": 1,
+    "msisdn": [
+      "10018"
+    ],
+    "imeisv": [],
+    "mme_host": [],
+    "mme_realm": [],
+    "purge_flag": [],
+    "access_restriction_data": 32,
+    "subscriber_status": 0,
+    "operator_determined_barring": 0,
+    "network_access_mode": 0,
+    "subscribed_rau_tau_timer": 12,
+    "imsi": "001010000010018",
+    "security": {
+      "k": "A6AC83B95BFE6858D02B7D8BB5148575",
+      "amf": "8000",
+      "op": null,
+      "opc": "348845B8A25055432C81D4BDF762879D"
+    },
+    "slice": [
+      {
+        "_id": "69e04781d8952b69198563b2",
+        "sst": 1,
+        "default_indicator": true,
+        "session": [
+          {
+            "qos": {
+              "arp": {
+                "priority_level": 8,
+                "pre_emption_capability": 1,
+                "pre_emption_vulnerability": 1
+              },
+              "index": 9
+            },
+            "ambr": {
+              "downlink": {
+                "value": 1,
+                "unit": 3
+              },
+              "uplink": {
+                "value": 1,
+                "unit": 3
+              }
+            },
+            "_id": "69e04781d8952b69198563b3",
+            "name": "internet",
+            "type": 3,
+            "pcc_rule": []
+          },
+          {
+            "qos": {
+              "arp": {
+                "priority_level": 1,
+                "pre_emption_capability": 1,
+                "pre_emption_vulnerability": 1
+              },
+              "index": 5
+            },
+            "ambr": {
+              "downlink": {
+                "value": 3580,
+                "unit": 1
+              },
+              "uplink": {
+                "value": 1530,
+                "unit": 1
+              }
+            },
+            "_id": "69e04781d8952b69198563b4",
+            "name": "ims",
+            "type": 3,
+            "pcc_rule": [
+              {
+                "qos": {
+                  "arp": {
+                    "priority_level": 2,
+                    "pre_emption_capability": 2,
+                    "pre_emption_vulnerability": 2
+                  },
+                  "mbr": {
+                    "downlink": {
+                      "value": 128,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 128,
+                      "unit": 1
+                    }
+                  },
+                  "gbr": {
+                    "downlink": {
+                      "value": 128,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 128,
+                      "unit": 1
+                    }
+                  },
+                  "index": 1
+                },
+                "_id": "69e04781d8952b69198563b5",
+                "flow": []
+              },
+              {
+                "qos": {
+                  "arp": {
+                    "priority_level": 4,
+                    "pre_emption_capability": 2,
+                    "pre_emption_vulnerability": 2
+                  },
+                  "mbr": {
+                    "downlink": {
+                      "value": 812,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 812,
+                      "unit": 1
+                    }
+                  },
+                  "gbr": {
+                    "downlink": {
+                      "value": 812,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 812,
+                      "unit": 1
+                    }
+                  },
+                  "index": 2
+                },
+                "_id": "69e04781d8952b69198563b6",
+                "flow": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "69e0478136286c57678563b1",
+    "ambr": {
+      "downlink": {
+        "value": 1,
+        "unit": 3
+      },
+      "uplink": {
+        "value": 1,
+        "unit": 3
+      }
+    },
+    "schema_version": 1,
+    "msisdn": [
+      "10019"
+    ],
+    "imeisv": [],
+    "mme_host": [],
+    "mme_realm": [],
+    "purge_flag": [],
+    "access_restriction_data": 32,
+    "subscriber_status": 0,
+    "operator_determined_barring": 0,
+    "network_access_mode": 0,
+    "subscribed_rau_tau_timer": 12,
+    "imsi": "001010000010019",
+    "security": {
+      "k": "4DFD1ACBE2BDCA7843A8CA052A2F33A1",
+      "amf": "8000",
+      "op": null,
+      "opc": "D2F17ECD4855FCB7D29CCB20C216EA70"
+    },
+    "slice": [
+      {
+        "_id": "69e0478136286c57678563b2",
+        "sst": 1,
+        "default_indicator": true,
+        "session": [
+          {
+            "qos": {
+              "arp": {
+                "priority_level": 8,
+                "pre_emption_capability": 1,
+                "pre_emption_vulnerability": 1
+              },
+              "index": 9
+            },
+            "ambr": {
+              "downlink": {
+                "value": 1,
+                "unit": 3
+              },
+              "uplink": {
+                "value": 1,
+                "unit": 3
+              }
+            },
+            "_id": "69e0478136286c57678563b3",
+            "name": "internet",
+            "type": 3,
+            "pcc_rule": []
+          },
+          {
+            "qos": {
+              "arp": {
+                "priority_level": 1,
+                "pre_emption_capability": 1,
+                "pre_emption_vulnerability": 1
+              },
+              "index": 5
+            },
+            "ambr": {
+              "downlink": {
+                "value": 3580,
+                "unit": 1
+              },
+              "uplink": {
+                "value": 1530,
+                "unit": 1
+              }
+            },
+            "_id": "69e0478136286c57678563b4",
+            "name": "ims",
+            "type": 3,
+            "pcc_rule": [
+              {
+                "qos": {
+                  "arp": {
+                    "priority_level": 2,
+                    "pre_emption_capability": 2,
+                    "pre_emption_vulnerability": 2
+                  },
+                  "mbr": {
+                    "downlink": {
+                      "value": 128,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 128,
+                      "unit": 1
+                    }
+                  },
+                  "gbr": {
+                    "downlink": {
+                      "value": 128,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 128,
+                      "unit": 1
+                    }
+                  },
+                  "index": 1
+                },
+                "_id": "69e0478136286c57678563b5",
+                "flow": []
+              },
+              {
+                "qos": {
+                  "arp": {
+                    "priority_level": 4,
+                    "pre_emption_capability": 2,
+                    "pre_emption_vulnerability": 2
+                  },
+                  "mbr": {
+                    "downlink": {
+                      "value": 812,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 812,
+                      "unit": 1
+                    }
+                  },
+                  "gbr": {
+                    "downlink": {
+                      "value": 812,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 812,
+                      "unit": 1
+                    }
+                  },
+                  "index": 2
+                },
+                "_id": "69e0478136286c57678563b6",
+                "flow": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "69e04782e486f37c3e8563b1",
+    "ambr": {
+      "downlink": {
+        "value": 1,
+        "unit": 3
+      },
+      "uplink": {
+        "value": 1,
+        "unit": 3
+      }
+    },
+    "schema_version": 1,
+    "msisdn": [
+      "10020"
+    ],
+    "imeisv": [],
+    "mme_host": [],
+    "mme_realm": [],
+    "purge_flag": [],
+    "access_restriction_data": 32,
+    "subscriber_status": 0,
+    "operator_determined_barring": 0,
+    "network_access_mode": 0,
+    "subscribed_rau_tau_timer": 12,
+    "imsi": "001010000010020",
+    "security": {
+      "k": "C3FC282C9B6A54808943FC459D5E1AA7",
+      "amf": "8000",
+      "op": null,
+      "opc": "5F7C927A46B140E5411E90AEDC8E397B"
+    },
+    "slice": [
+      {
+        "_id": "69e04782e486f37c3e8563b2",
+        "sst": 1,
+        "default_indicator": true,
+        "session": [
+          {
+            "qos": {
+              "arp": {
+                "priority_level": 8,
+                "pre_emption_capability": 1,
+                "pre_emption_vulnerability": 1
+              },
+              "index": 9
+            },
+            "ambr": {
+              "downlink": {
+                "value": 1,
+                "unit": 3
+              },
+              "uplink": {
+                "value": 1,
+                "unit": 3
+              }
+            },
+            "_id": "69e04782e486f37c3e8563b3",
+            "name": "internet",
+            "type": 3,
+            "pcc_rule": []
+          },
+          {
+            "qos": {
+              "arp": {
+                "priority_level": 1,
+                "pre_emption_capability": 1,
+                "pre_emption_vulnerability": 1
+              },
+              "index": 5
+            },
+            "ambr": {
+              "downlink": {
+                "value": 3580,
+                "unit": 1
+              },
+              "uplink": {
+                "value": 1530,
+                "unit": 1
+              }
+            },
+            "_id": "69e04782e486f37c3e8563b4",
+            "name": "ims",
+            "type": 3,
+            "pcc_rule": [
+              {
+                "qos": {
+                  "arp": {
+                    "priority_level": 2,
+                    "pre_emption_capability": 2,
+                    "pre_emption_vulnerability": 2
+                  },
+                  "mbr": {
+                    "downlink": {
+                      "value": 128,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 128,
+                      "unit": 1
+                    }
+                  },
+                  "gbr": {
+                    "downlink": {
+                      "value": 128,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 128,
+                      "unit": 1
+                    }
+                  },
+                  "index": 1
+                },
+                "_id": "69e04782e486f37c3e8563b5",
+                "flow": []
+              },
+              {
+                "qos": {
+                  "arp": {
+                    "priority_level": 4,
+                    "pre_emption_capability": 2,
+                    "pre_emption_vulnerability": 2
+                  },
+                  "mbr": {
+                    "downlink": {
+                      "value": 812,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 812,
+                      "unit": 1
+                    }
+                  },
+                  "gbr": {
+                    "downlink": {
+                      "value": 812,
+                      "unit": 1
+                    },
+                    "uplink": {
+                      "value": 812,
+                      "unit": 1
+                    }
+                  },
+                  "index": 2
+                },
+                "_id": "69e04782e486f37c3e8563b6",
+                "flow": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "69e047c95fb8d800158fee2e",
+    "ambr": {
+      "downlink": {
+        "value": 1,
+        "unit": 3
+      },
+      "uplink": {
+        "value": 1,
+        "unit": 3
+      }
+    },
+    "schema_version": 1,
+    "msisdn": [],
+    "imeisv": "3554188723969101",
+    "mme_host": [],
+    "mme_realm": [],
+    "purge_flag": [],
+    "access_restriction_data": 32,
+    "subscriber_status": 0,
+    "operator_determined_barring": 0,
+    "network_access_mode": 2,
+    "subscribed_rau_tau_timer": 12,
+    "imsi": "001010000010001",
+    "security": {
+      "k": "41AD3D561088759B78DEBD8220626216",
+      "amf": "8000",
+      "op": null,
+      "opc": "8D70266747CB9F224393D9F7362481E6",
+      "sqn": 961
+    },
+    "slice": [
+      {
+        "_id": "69e047ca5fb8d800158fee2f",
+        "sst": 1,
+        "default_indicator": true,
+        "session": [
+          {
+            "qos": {
+              "arp": {
+                "priority_level": 8,
+                "pre_emption_capability": 1,
+                "pre_emption_vulnerability": 1
+              },
+              "index": 9
+            },
+            "ambr": {
+              "downlink": {
+                "value": 1,
+                "unit": 3
+              },
+              "uplink": {
+                "value": 1,
+                "unit": 3
+              }
+            },
+            "_id": "69e047ca5fb8d800158fee30",
+            "name": "internet",
+            "type": 3,
+            "pcc_rule": []
+          }
+        ]
+      }
+    ],
+    "__v": 0
+  }
+]

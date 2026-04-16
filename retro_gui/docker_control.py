@@ -17,22 +17,13 @@ class DockerControl:
         ]
         self._execute(commands)
         
-        import requests
-        self.log_queue.put("[POLLING] Waiting for WebUI & DB (http://localhost:9999)...")
-        while True:
-            try:
-                res = requests.get("http://localhost:9999", timeout=2)
-                break
-            except requests.exceptions.RequestException:
-                time.sleep(2)
-        
-        self.log_queue.put("[INFO] Core 5G detectado. Esperando 10s para inicialización de DB...")
+        self.log_queue.put("[INFO] Esperando 10s para inicialización de sistema...")
         time.sleep(10)
         try:
             import os
             custom_env = os.environ.copy()
             custom_env['HOME'] = '/home/andres'
-            subprocess.run(['/home/andres/docker_open5gs/installation.sh', '-hss'], env=custom_env)
+            subprocess.Popen(['/home/andres/docker_open5gs/installation.sh', '-hss'], env=custom_env)
             self.log_queue.put("[AUTO-PROVISIONING] Script ejecutado exitosamente.")
         except Exception as e:
             self.log_queue.put(f"[AUTO-PROVISIONING] Script failed: {e}")

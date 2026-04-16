@@ -7,9 +7,30 @@ class ArchitectureGraph:
         self.font = font
         self.graph = nx.DiGraph()
         self._build_graph()
-        self.pos = nx.spring_layout(self.graph, seed=42)
-        self._normalize_positions()
+        self.raw_pos = {
+            "UE": (0.05, 0.5),
+            "gNB": (0.2, 0.5),
+            "UPF": (0.4, 0.8),
+            "AMF": (0.4, 0.3),
+            "SMF": (0.6, 0.6),
+            "AUSF": (0.6, 0.2),
+            "UDM": (0.6, 0.4),
+            "NSSF": (0.4, 0.1),
+            "PCF": (0.8, 0.6),
+            "NRF": (0.5, 0.1),
+            "UDR": (0.8, 0.4),
+            "Internet": (0.8, 0.8),
+            "BSF": (0.2, 0.2),
+            "SCP": (0.2, 0.8)
+        }
+        self.pos = {}
+        self._calculate_positions()
         
+    def _calculate_positions(self):
+        w, h = self.rect.width - 60, self.rect.height - 60
+        for node, (rx, ry) in self.raw_pos.items():
+            self.pos[node] = (int(self.rect.x + 30 + rx * w), int(self.rect.y + 30 + ry * h))
+
     def _build_graph(self):
         nodes = ["UE", "gNB", "AMF", "SMF", "UPF", "UDM", "UDR", "NRF", "AUSF", "PCF", "NSSF", "BSF", "SCP", "Internet"]
         self.graph.add_nodes_from(nodes)
@@ -30,19 +51,6 @@ class ArchitectureGraph:
             ("PCF", "UDR", "N36"),
         ]
         self.graph.add_edges_from((u, v, {'label': l}) for u, v, l in edges)
-
-    def _normalize_positions(self):
-        min_x = min(p[0] for p in self.pos.values())
-        max_x = max(p[0] for p in self.pos.values())
-        min_y = min(p[1] for p in self.pos.values())
-        max_y = max(p[1] for p in self.pos.values())
-        
-        w, h = self.rect.width - 60, self.rect.height - 60
-        for node in self.pos:
-            nx_x, nx_y = self.pos[node]
-            new_x = self.rect.x + 30 + ((nx_x - min_x) / (max_x - min_x)) * w
-            new_y = self.rect.y + 30 + ((nx_y - min_y) / (max_y - min_y)) * h
-            self.pos[node] = (int(new_x), int(new_y))
 
     def draw(self, surface):
         pygame.draw.rect(surface, (10, 30, 10), self.rect)

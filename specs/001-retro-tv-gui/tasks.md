@@ -112,6 +112,72 @@ description: "Task list for 5G Retro TV GUI implementation"
 
 ---
 
+---
+
+## Phase 8: User Story 5 - Bugfix Iteration (Priority: P1)
+
+**Goal**: Fix the bash logic, correctly manage the API REST session, and render the 3GPP graph statically to avoid visual overlaps.
+
+**Independent Test**: Can be tested by verifying successful Docker network sequence execution, successful API requests via GUI, and a static left-to-right nodes layout.
+
+### Implementation for User Story 5
+
+- [x] T021 [US5] Implement wait 10 seconds and run simple subprocess in `retro_gui/docker_control.py`. Remove any other dead subscriber uploading logic.
+- [x] T022 [P] [US5] Use `requests.Session()` globally and authenticate at `/api/auth/login` before DB calls in `retro_gui/subscriber_api.py`.
+- [x] T023 [US5] Connect the correct UI Form callbacks logically and display output on CRT terminal in `retro_gui/ui_components.py` & `retro_gui/main.py`.
+- [x] T024 [P] [US5] Replace `nx.spring_layout` with a fixed topology visual coordinates map and correct interfaces in `retro_gui/network_graph.py`.
+
+**Checkpoint**: At this point, the system should be fully stable and address all bugfixes.
+
+---
+
+## Phase 9: User Story 6 - Bugfix Iteration 2 (Priority: P1)
+
+**Goal**: Guarantee fallback on CRUD operations if WebUI is missing, implement an interactive textual input box for the IMSI over the keyboard rectangle, and pipe operations to the CRT logs.
+
+**Independent Test**: Can be tested by shutting down only the WebUI container and verifying if adding a subscriber via the GUI works via docker exec fallback. Or by typing a specific IMSI and seeing it reflected on screen and in DB.
+
+### Implementation for User Story 6
+
+- [x] T025 [US6] `retro_gui/ui_components.py`: Refactor `ControlsPanel` keyboard rectangle to act as a stateful Input Box reacting to KEYDOWN events for typing an IMSI string.
+- [x] T026 [P] [US6] `retro_gui/subscriber_api.py`: Add `docker exec udr /open5gs/misc/db/open5gs-dbctl add <imsi>` (and corresponding delete logic) as a fallback mechanism for `add_subscriber` and `delete_subscriber`.
+- [x] T027 [US6] `retro_gui/main.py`: Capture keyboard inputs to feed the new Input Box. Update Add and Delete Subscriber buttons to use the text currently typed instead of hardcoded strings. Ensure all API and Fallback boolean results are captured and sent to `docker.log_queue` to render on the CRT.
+- [x] T028 [US6] `retro_gui/main.py` & `retro_gui/docker_control.py`: Final pass to ensure all docker_control routines are clean and strictly minimal.
+
+**Checkpoint**: At this point, the GUI is fully interactive with the user keyboard and robust against API failures.
+
+---
+
+## Phase 10: User Story 7 - Bugfix Iteration 3 (Priority: P1)
+
+**Goal**: Fully comply with Open5GS valid API JSON schema and routes endpoints, and show error output traces on the CRT GUI terminal.
+
+**Independent Test**: Typing an IMSI and pressing Add should result in a successful API call yielding a 200/201 response. If it fails, the detailed JSON error from the WebUI `res.text` must be visibly output in the CRT log text.
+
+### Implementation for User Story 7
+
+- [x] T029 [US7] `retro_gui/subscriber_api.py`: Correct `base_url` routing to `/api/subscriber` instead of DB path, adjusting GET, POST, and DELETE calls.
+- [x] T030 [US7] `retro_gui/subscriber_api.py`: Update `add_subscriber` POST payload to exactly match the complete mandatory WebUI schema (incl. `ambr`, `qos`, `pcc_rule`). Modify `add_subscriber` and `delete_subscriber` to return `(bool_success, string_message)` pairs to relay detailed error traces dynamically.
+- [x] T031 [US7] `retro_gui/main.py`: Hard-wire the `ADD` / `DEL` callbacks to default to `001010000010001` if the input text is empty. Process the `(success, msg)` feedback outputting any HTTP errors or trace messages to the `docker.log_queue`.
+
+**Checkpoint**: Core CRUD functionalities operate with perfect Open5GS endpoint schema compliance and provide debug insights continuously on failure.
+
+---
+
+## Phase 11: User Story 8 - Clean Subscriber List Display and JSON Dump (Priority: P2)
+
+**Goal**: Refactor the output processing of the "List Subscribers" query to prevent Pygame terminal overflow, presenting parsed IMSIs and keeping the backend JSON intact within a data dump file.
+
+**Independent Test**: Clicking "List Subscribers" accurately populates the terminal with one-line summaries (`[+] IMSI: <imsi> | Status: Registrado`) and successfully generates a `subscribers_dump.json` file in the project's root folder.
+
+### Implementation for User Story 8
+
+- [x] T032 [US8] `retro_gui/main.py`: Refactor `fetch_list()` nested function within the `btn_lst_sub_rect` block. Iterate the JSON array to print summarized IMSIs to the CRT via `docker.log_queue`, dump the full object via Python's `json` library into `subscribers_dump.json`, and append the success message.
+
+**Checkpoint**: User sees clean network outputs on the GUI while retaining the ability to audit raw JSON responses via filesystem.
+
+---
+
 ## Dependencies & Execution Order
 
 ### Phase Dependencies

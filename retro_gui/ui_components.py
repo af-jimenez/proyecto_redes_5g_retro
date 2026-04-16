@@ -52,27 +52,15 @@ class ControlsPanel:
         
         self.btn_power_rect = pygame.Rect(rect.x + 20, rect.y + 20, 100, 40)
         self.btn_add_sub_rect = pygame.Rect(rect.x + 20, rect.y + 80, 150, 30)
-        self.btn_lst_sub_rect = pygame.Rect(rect.x + 20, rect.y + 120, 150, 30)
-        self.btn_toggle_view_rect = pygame.Rect(rect.x + 20, rect.y + 160, 150, 30)
+        self.btn_del_sub_rect = pygame.Rect(rect.x + 20, rect.y + 120, 150, 30)
+        self.btn_lst_sub_rect = pygame.Rect(rect.x + 20, rect.y + 160, 150, 30)
+        self.btn_toggle_view_rect = pygame.Rect(rect.x + 20, rect.y + 200, 150, 30)
+        self.input_rect = pygame.Rect(rect.x + 20, rect.y + 250, rect.width - 40, 40)
         
+        self.input_text = ""
+        self.input_active = False
         self.api = SubscriberApi()
         
-    def handle_event(self, event):
-        if event.type == pygame.MOUSEBUTTONDOWN and event.button == 1:
-            if self.btn_power_rect.collidepoint(event.pos):
-                self.network_active = not self.network_active
-                return "TOGGLE_POWER"
-            if self.btn_add_sub_rect.collidepoint(event.pos):
-                res = self.api.add_subscriber("001010000010002", "465B5CE8B199B49FAA5F0A2EE238A6BC", "E8ED289DEBA952E4283B54E88E6183CA")
-                return f"ADD_SUB: {'SUCCESS' if res else 'FAIL'}"
-            if self.btn_lst_sub_rect.collidepoint(event.pos):
-                res = self.api.list_subscribers()
-                import json
-                return "LST_SUB:" + json.dumps(res, indent=2)
-            if self.btn_toggle_view_rect.collidepoint(event.pos):
-                return "TOGGLE_VIEW"
-                
-        return None
 
     def draw(self, surface):
         pygame.draw.rect(surface, (50, 30, 20), self.rect) 
@@ -90,11 +78,15 @@ class ControlsPanel:
 
         # Draw secondary buttons
         pygame.draw.rect(surface, (100, 100, 100), self.btn_add_sub_rect)
+        pygame.draw.rect(surface, (100, 100, 100), self.btn_del_sub_rect)
         pygame.draw.rect(surface, (100, 100, 100), self.btn_lst_sub_rect)
         pygame.draw.rect(surface, (100, 100, 100), self.btn_toggle_view_rect)
         
         t1 = self.font.render("Add Subscriber", True, (0, 0, 0))
         surface.blit(t1, (self.btn_add_sub_rect.x + 5, self.btn_add_sub_rect.y + 5))
+
+        td = self.font.render("Del Subscriber", True, (0, 0, 0))
+        surface.blit(td, (self.btn_del_sub_rect.x + 5, self.btn_del_sub_rect.y + 5))
         
         t2 = self.font.render("List Subscribers", True, (0, 0, 0))
         surface.blit(t2, (self.btn_lst_sub_rect.x + 5, self.btn_lst_sub_rect.y + 5))
@@ -102,9 +94,11 @@ class ControlsPanel:
         t3 = self.font.render("TOGGLE VIEW", True, (0, 0, 0))
         surface.blit(t3, (self.btn_toggle_view_rect.x + 5, self.btn_toggle_view_rect.y + 5))
         
-        # Keyboard Deco
-        kb_rect = pygame.Rect(self.rect.x + 20, self.rect.y + 200, self.rect.width - 40, 150)
-        pygame.draw.rect(surface, (10, 10, 10), kb_rect)
-        pygame.draw.rect(surface, (100, 100, 100), kb_rect, 2)
-        decot = self.font.render("[ Q W E R T Y ]", True, (80, 80, 80))
-        surface.blit(decot, (kb_rect.x + 10, kb_rect.y + 10))
+        # Interactive Input Box
+        color = (200, 255, 200) if self.input_active else (100, 100, 100)
+        pygame.draw.rect(surface, (10, 10, 10), self.input_rect)
+        pygame.draw.rect(surface, color, self.input_rect, 2)
+        
+        display_text = self.input_text if self.input_text else "[ Type IMSI ]"
+        txt_surface = self.font.render(display_text, True, color)
+        surface.blit(txt_surface, (self.input_rect.x + 10, self.input_rect.y + 10))
