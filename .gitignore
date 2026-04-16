@@ -1,0 +1,11 @@
+log/
+**/*.log
+**/*.ctxt
+**/*.pcap
+**/*.db
+**/*.db-shm
+**/*.db-wal
+__pycache__/
+*.pyc
+venv/
+.venv/

@@ -1,50 +1,50 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!-- Sync Impact Report:
+- Version change: Initial Draft -> 1.0.0
+- Modified principles: Replaced generic templates with specific rules for the Retro 5G TV GUI.
+- Added sections: Core Principles, Network Control Rules.
+- Removed sections: Stand-in templates.
+- Templates requiring updates: ✅ None
+- Follow-up TODOs: None.
+-->
+# Retro 5G TV GUI Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Exclusive Working Directory for GUI
+All GUI-specific code **MUST** reside exclusively in the `retro_gui/` subfolder. The application must not modify existing `.yaml`, `.sh`, or `.env` files located in the root directory (`/home/andres/docker_open5gs`).
+Rationale: Ensures a clean separation between the user interface application and the network deployment artifacts.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Explicit Tech Stack
+The project **MUST** utilize Python 3.10 and Pygame 2.x for the graphical component. Network requests for API communication must use `requests` or `httpx`, and the architecture 5GC graph must be built with `networkx`.
+Rationale: Mandated technology stack to enforce compatibility and performance for simulating hardware.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Aesthetics & UI Identity
+The program **MUST** simulate a retro wooden CRT television. The UI requires green phosphor text, scanlines, a simulated curved screen, random screen flicker, and simulated wooden frames. Reference images can be loaded from `retro_gui/assets/`.
+Rationale: Delivering a highly thematic, engaging command console mimicking obsolete technology to control advanced 5G networks.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Two-Panel Layout
+The interface **MUST** be divided into two main panels:
+1. **Monitor (Left)**: Renders standard output/stderr of subprocesses in real-time, and draws a 5GC architecture graph (Nodos: UE, gNB, AMF, UDM, UDR, UPF, SMF) when the network is active.
+2. **Controles (Right)**: Contains Power switch/knob, state LEDs, and Subscriber management interfacing with `localhost:9999/api/db/Subscriber` (credentials: admin/1423).
+Rationale: Ensures control separation and clear observability.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+## Network Control Rules
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+### Deployment Sequencing (ON)
+The network **MUST** be brought up using background subprocesses on separate threads, executed from the root directory (`..` relative to `retro_gui/`) with the following uninterrupted sequence:
+1. Carga de variables: `set -a && source .env && set +a`
+2. Preparación del host: `ufw disable`, `sysctl -w net.ipv4.ip_forward=1`, `cpupower frequency-set -g performance`
+3. Despliegue 5G: `docker compose -f sa-deploy.yaml up -d` and then `docker compose -f srsgnb.yaml up -d`
+4. Carga de usuarios: `./installation.sh -hss`
+Note: The Python script will run as superuser, so `sudo` prompts must not be handled in the GUI subprocess execution.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+### Teardown Sequencing (OFF)
+The network **MUST** be destroyed cleanly using the following sequence from the root directory:
+1. Destrucción de red: `docker compose -f sa-deploy.yaml down -v` and `docker compose -f srsgnb.yaml down -v`
+2. Limpieza de interfaces: `./reset.sh`
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+Any change to the UI logic must not violate the deployment sequences or the directory isolation rules. The visual aesthetic is a hard constraint and must feature in PRs involving frontend updates.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2026-04-09 | **Last Amended**: 2026-04-09
