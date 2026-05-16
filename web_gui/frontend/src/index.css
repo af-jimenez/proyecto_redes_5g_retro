@@ -1,0 +1,258 @@
+:root {
+  --bg-color: #050505;
+  --glass-bg: rgba(10, 20, 10, 0.85);
+  --glass-border: rgba(50, 150, 50, 0.4);
+  --accent-blue: #3b82f6;
+  --accent-green: #10b981;
+  --accent-red: #ef4444;
+  --text-primary: #4ade80;
+  --text-secondary: #059669;
+  --font-main: 'JetBrains Mono', monospace;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-primary);
+  font-family: var(--font-main);
+  min-height: 100vh;
+  overflow: hidden;
+  text-shadow: 0 0 5px rgba(74, 222, 128, 0.6);
+}
+
+/* --- Retro CRT TV Effects --- */
+body::before {
+  content: " ";
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+  z-index: 999;
+  background-size: 100% 2px, 3px 100%;
+  pointer-events: none;
+}
+
+body::after {
+  content: " ";
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  background: radial-gradient(circle, rgba(0,0,0,0) 60%, rgba(0,0,0,0.8) 100%);
+  z-index: 1000;
+  pointer-events: none;
+  box-shadow: inset 0 0 100px rgba(0,0,0,0.9);
+}
+
+@keyframes flicker {
+  0% { opacity: 0.95; }
+  5% { opacity: 0.85; }
+  10% { opacity: 0.95; }
+  15% { opacity: 1; }
+  100% { opacity: 1; }
+}
+
+#root {
+  animation: flicker 0.15s infinite;
+}
+/* ----------------------------- */
+
+.dashboard {
+  display: flex;
+  height: 100vh;
+  padding: 30px;
+  gap: 24px;
+  position: relative;
+  z-index: 10;
+  border-radius: 20px;
+  /* Simulating curved screen distortion slightly */
+  transform: scale(0.98);
+}
+
+.panel {
+  background: var(--glass-bg);
+  border: 2px solid var(--glass-border);
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: inset 0 0 20px rgba(0, 255, 0, 0.1), 0 0 15px rgba(0, 255, 0, 0.2);
+}
+
+.panel-left {
+  flex: 2;
+  overflow: hidden;
+}
+
+.panel-right {
+  flex: 1;
+  overflow-y: auto;
+}
+
+h2 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-bottom: 1px solid var(--glass-border);
+  padding-bottom: 10px;
+}
+
+.terminal-wrapper {
+  flex: 1;
+  background: #000;
+  border-radius: 8px;
+  padding: 16px;
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  color: #4ade80;
+  overflow-y: auto;
+  box-shadow: inset 0 0 15px rgba(0,255,0,0.15);
+  border: 1px solid #1f2937;
+  white-space: pre-wrap;
+}
+
+.btn {
+  background: rgba(0, 50, 0, 0.5);
+  border: 1px solid var(--glass-border);
+  color: var(--text-primary);
+  padding: 12px 16px;
+  border-radius: 4px;
+  font-family: var(--font-main);
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  margin-bottom: 12px;
+  text-shadow: 0 0 5px rgba(74, 222, 128, 0.8);
+  text-transform: uppercase;
+}
+
+.btn:hover {
+  background: rgba(0, 100, 0, 0.6);
+  box-shadow: 0 0 10px rgba(0, 255, 0, 0.5);
+}
+
+.btn-primary {
+  border-color: #3b82f6;
+  color: #60a5fa;
+  text-shadow: 0 0 5px rgba(96, 165, 250, 0.8);
+}
+.btn-primary:hover {
+  background: rgba(0, 50, 100, 0.6);
+  box-shadow: 0 0 10px rgba(59, 130, 246, 0.5);
+}
+
+.btn-danger {
+  border-color: #ef4444;
+  color: #f87171;
+  text-shadow: 0 0 5px rgba(248, 113, 113, 0.8);
+}
+.btn-danger:hover {
+  background: rgba(100, 0, 0, 0.6);
+  box-shadow: 0 0 10px rgba(239, 68, 68, 0.5);
+}
+
+.btn-success {
+  border-color: #10b981;
+}
+
+.input-field {
+  width: 100%;
+  background: #000;
+  border: 1px solid var(--glass-border);
+  color: var(--text-primary);
+  padding: 12px;
+  border-radius: 4px;
+  font-family: var(--font-mono);
+  margin-bottom: 16px;
+  outline: none;
+  box-shadow: inset 0 0 5px rgba(0, 255, 0, 0.2);
+}
+
+.input-field:focus {
+  border-color: #4ade80;
+  box-shadow: 0 0 10px rgba(0, 255, 0, 0.5);
+}
+
+.graph-container {
+  flex: 1;
+  background: rgba(0, 0, 0, 0.5);
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid var(--glass-border);
+}
+
+.subscribers-list {
+  background: rgba(0, 0, 0, 0.5);
+  border-radius: 4px;
+  padding: 12px;
+  margin-top: 16px;
+  max-height: 200px;
+  overflow-y: auto;
+  border: 1px solid var(--glass-border);
+}
+
+.subscriber-item {
+  padding: 8px;
+  border-bottom: 1px dashed var(--glass-border);
+  font-size: 0.9rem;
+}
+
+/* Tooltip Styles */
+.custom-tooltip {
+  position: absolute;
+  background: rgba(0, 20, 0, 0.95);
+  border: 1px solid #4ade80;
+  padding: 10px;
+  border-radius: 4px;
+  width: 220px;
+  font-size: 0.75rem;
+  color: #4ade80;
+  box-shadow: 0 0 10px rgba(0, 255, 0, 0.3);
+  pointer-events: none;
+  z-index: 100;
+  text-shadow: none;
+  top: -10px;
+  left: 90px;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.react-flow__node:hover .custom-tooltip {
+  opacity: 1;
+}
+
+.react-flow__node {
+  transition: z-index 0.1s;
+}
+
+.react-flow__node:hover {
+  z-index: 1000 !important;
+}
+
+.tooltip-title {
+  font-weight: bold;
+  border-bottom: 1px solid #4ade80;
+  margin-bottom: 5px;
+  padding-bottom: 3px;
+  text-transform: uppercase;
+}

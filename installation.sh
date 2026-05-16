@@ -196,7 +196,7 @@ function hss_configuration() {
         # Split the subscriber details into variables
         read -r imsi msisdn key1 key2 <<< "$subscriber"
         # Execute the command to add the subscriber using open5gs-dbctl
-        sudo docker exec -it udr misc/db/open5gs-dbctl add "$imsi" "$msisdn" "$key1" "$key2" 8000
+        sudo docker exec -i udr misc/db/open5gs-dbctl add "$imsi" "$msisdn" "$key1" "$key2" 8000
     done
 }
 
@@ -285,7 +285,7 @@ function pyhss_configuration() {
     # Load and configure Access Point Names (APNs)
     apn_name="internet"
     apn_id=1
-    sudo docker exec -it pyhss curl -X 'PUT' \
+    sudo docker exec -i pyhss curl -X 'PUT' \
             "$BASE_URL/apn/" \
             -H 'accept: application/json' \
             -H 'Content-Type: application/json' \
@@ -307,7 +307,7 @@ function pyhss_configuration() {
             }"
     apn_name="ims"
     apn_id=2
-    sudo docker exec -it pyhss curl -X 'PUT' \
+    sudo docker exec -i pyhss curl -X 'PUT' \
             "$BASE_URL/apn/" \
             -H 'accept: application/json' \
             -H 'Content-Type: application/json' \
@@ -1988,22 +1988,22 @@ function main() {
 		osmohlr_configuration
 		exit 1;;
         -showAPNspyhss | --showAPNspyhss)
-                docker exec -it pyhss curl -X 'GET' \
+                docker exec -i pyhss curl -X 'GET' \
   'http://192.168.23.219:8080/apn/list?page=0&page_size=200' \
   -H 'accept: application/json'
             exit 1;;
         -showAUCspyhss | --showAUCspyhss)
-                docker exec -it pyhss curl -X 'GET' \
+                docker exec -i pyhss curl -X 'GET' \
   'http://192.168.23.219:8080/auc/list?page=0&page_size=200' \
   -H 'accept: application/json'
             exit 1;;
         -showsubscriberspyhss | --showsubscriberspyhss)
-                docker exec -it pyhss curl -X 'GET' \
+                docker exec -i pyhss curl -X 'GET' \
   'http://192.168.23.219:8080/subscriber/list?page=0&page_size=200' \
   -H 'accept: application/json'
             exit 1;;
         -showIMSsubscriberspyhss | --showIMSsubscriberspyhss)
-                docker exec -it pyhss curl -X 'GET' \
+                docker exec -i pyhss curl -X 'GET' \
   'http://192.168.23.219:8080/ims_subscriber/list?page=0&page_size=200' \
   -H 'accept: application/json'
             exit 1;;
