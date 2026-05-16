@@ -75,8 +75,16 @@ sed -i 's|UE1_IMSI|'$UE1_IMSI'|g' /etc/srsran/ue.conf
 sed -i 's|SRS_UE_IP|'$SRS_UE_IP'|g' /etc/srsran/ue.conf
 sed -i 's|SRS_ENB_IP|'$SRS_ENB_IP'|g' /etc/srsran/ue.conf
 sed -i 's|SRS_GNB_IP|'$SRS_GNB_IP'|g' /etc/srsran/ue.conf
-sed -i 's|TAC|'$TAC'|g' /etc/srsran/rr.conf
+sed -i 's|TAC|'$TAC'|g' /etc/srsran/rr.conf 2>/dev/null || true
 
+if [[ "$LTE_BAND" == "8" ]]; then
+	DL_EARFCN="3700"
+else
+	DL_EARFCN="3350"
+fi
+sed -i 's|DL_EARFCN|'$DL_EARFCN'|g' /etc/srsran/rr.conf 2>/dev/null || true
+sed -i 's|DL_EARFCN|'$DL_EARFCN'|g' /etc/srsran/ue.conf 2>/dev/null || true
+sed -i 's|DL_EARFCN|'$DL_EARFCN'|g' /etc/srsran/enb.conf 2>/dev/null || true
 # For dbus not started issue when host machine is running Ubuntu 22.04
 service dbus start && service avahi-daemon start
 

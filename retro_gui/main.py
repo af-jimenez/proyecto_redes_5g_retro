@@ -3,7 +3,7 @@ import sys
 import queue
 from crt_effects import CRTEffects
 from ui_components import TerminalUI, ControlsPanel
-from docker_control import DockerControl
+from docker_control import DockerControl, DockerStatusCollector
 from network_graph import ArchitectureGraph
 
 def main():
@@ -17,6 +17,7 @@ def main():
     
     crt = CRTEffects(WIDTH, HEIGHT)
     docker = DockerControl()
+    status_collector = DockerStatusCollector()
     
     left_rect = pygame.Rect(20, 20, int(WIDTH * 0.6) - 30, HEIGHT - 40)
     right_rect = pygame.Rect(int(WIDTH * 0.6) + 10, 20, int(WIDTH * 0.4) - 30, HEIGHT - 40)
@@ -44,9 +45,11 @@ def main():
                     controls.network_active = not controls.network_active
                     if controls.network_active:
                         docker.start_network()
+                        status_collector.start()
                         view_mode = 'terminal'
                     else:
                         docker.stop_network()
+                        status_collector.stop()
                         view_mode = 'terminal'
                 
                 # 2. TOGGLE VIEW BUTTON
@@ -156,7 +159,8 @@ def main():
         
         # Render left panel
         if view_mode == 'graph' and controls.network_active:
-            graph.draw(screen)
+            current_status = status_collector.get_status()
+            graph.draw(screen, current_status)
         else:
             term.draw(screen)
             

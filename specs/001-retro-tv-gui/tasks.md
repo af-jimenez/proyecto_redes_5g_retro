@@ -202,3 +202,38 @@ description: "Task list for 5G Retro TV GUI implementation"
 
 ### Incremental Delivery
 Subsequent stories build upon the MVP to finalize the entire specification. Follow tasks tightly keeping strict single-responsibility boundaries for each file module.
+
+---
+
+## Phase 12: User Story 9 - Real-Time Docker Container Status Monitoring (Priority: P1)
+
+**Goal**: Monitor real-time container states using the Docker Python SDK and visually represent their status dynamically on the retro UI.
+
+**Independent Test**: The network map updates colors automatically every 5 seconds without user intervention based on actual Docker container states (running, exited, not_found).
+
+### Implementation for User Story 9
+
+- [x] T033 [US9] `retro_gui/docker_control.py`: Implement `DockerStatusCollector` class with a thread running every 5 seconds that utilizes `docker.from_env()`. Collect statuses for all 5G SA and No-3GPP containers using `client.containers.list(all=True)` into a `{ 'nombre_nodo': 'estado' }` dictionary and expose it via a thread-safe structure (like a `queue` or shared dictionary).
+- [x] T034 [P] [US9] `retro_gui/network_graph.py`: Modify `ArchitectureGraph.__init__` and `_build_graph` to include the No-3GPP containers (mongo, webui, grafana, metrics, portainer) disconnected from the main edge graph.
+- [x] T035 [P] [US9] `retro_gui/network_graph.py`: Update the static layout positions (`self.raw_pos`). Ensure 5G SA nodes flow left to right in the center, and No-3GPP nodes align vertically/horizontally in an isolated area without group labels.
+- [x] T036 [US9] `retro_gui/network_graph.py`: Update the `draw` method to accept a `status_dict` parameter. Render node colors dynamically based on the state: Green (`#00FF00`) for `running`, Retro Red (`#FF0000`) for `exited`/down, and Dark Gray for `not_found`/undeployed.
+- [x] T037 [US9] `retro_gui/main.py`: Add polling/fetching of the `status_dict` from `DockerStatusCollector` in the main Pygame loop. Pass this dictionary to `graph.draw(screen, current_status_dict)` to redraw it automatically without restarting the application.
+- [x] T038 [US9] `retro_gui/main.py`: Tie the start/stop initialization of the `DockerStatusCollector` to the existing GUI ON/OFF power button logic. On OFF, the status dict should correctly map all expected nodes to fallen or 'not_found' states.
+
+---
+
+## Phase 13: User Story 10 - Bugfix Iteration 4: Docker Monitor Refactor (Priority: P1)
+
+**Goal**: Fix topology monitor misrepresenting gNB, Internet, and UE nodes.
+
+**Independent Test**: Monitor debug outputs verify that gNB maps correctly, the socket correctly passes/fails for internet, and fake log matches UE connection.
+
+### Implementation for User Story 10
+
+- [ ] T039 [US10] `retro_gui/docker_control.py`: Add `NAME_MAP = {'GNB': 'srsgnb'}` dictionary to `DockerStatusCollector`. Update mapping logic in `_collect_loop()` to use the map and correctly report the gNB status via its physical container name.
+- [ ] T040 [P] [US10] `retro_gui/docker_control.py`: Implement `check_internet_access()` using the `socket` library to ping `8.8.8.8:53`. Bypass Docker container checks for 'Internet' and evaluate its status directly using this check.
+- [ ] T041 [US10] `retro_gui/docker_control.py`: Evaluate the `UE` node by explicitly fetching `tail` logs from the `srsgnb` container. Use regex or string matching for predefined successful connection prints (`RRC connected`, `PDU session established`, `imsi`). Set UE to `running` on match.
+- [ ] T042 [US10] `retro_gui/docker_control.py`: Insert temporary variables with fake successful connection strings and offline test scenarios to force and output debug prints showcasing robust detection. Ensure logs are clearly identifiable in stdout.
+- [ ] T043 [US10] `retro_gui/network_graph.py`: Verify that the GUI handles new states explicitly without regressions.
+
+**Checkpoint**: The Docker topology correctly handles non-Docker logical nodes and physical name misalignments robustly.

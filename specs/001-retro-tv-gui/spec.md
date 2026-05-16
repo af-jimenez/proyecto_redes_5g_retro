@@ -117,6 +117,21 @@ As a network operator, I want the output of the "List Subscribers" button to be 
 2. **Given** the raw JSON received from the API, **When** processed, **Then** the application MUST save the full JSON payload successfully to a local file `subscribers_dump.json`.
 3. **Given** the successful dump of the JSON, **When** finished, **Then** it MUST print a confirmation `[INFO] Detalles completos exportados a subscribers_dump.json.` on the CRT terminal.
 
+### User Story 10 - Bugfix Iteration 4: Docker Monitor Refactor (gNB, Internet, UE Nodes) (Priority: P1)
+
+As a network operator, I need the topology monitor to correctly reflect the states of the gNB, Internet, and UE nodes which are currently erroneously shown as 'not_found', implementing specific health checks and log parsing instead of simple container name matching.
+
+**Why this priority**: Without these fixes, the entire left side of the network graph appears broken (gray), hiding crucial real-time status of the radio network and user equipment.
+
+**Independent Test**: Can be tested by manually observing log prints showing the verification steps (gNB matches, internet connection passes/fails, fake UE log parses successfully).
+
+**Acceptance Scenarios**:
+
+1. **Given** the active docker collector, **When** evaluating the `gNB` node, **Then** it MUST map the node strictly to the physical container name `srsgnb` via a name-mapping dictionary, updating the `gNB` node correctly.
+2. **Given** the active docker collector, **When** evaluating the `Internet` node, **Then** it MUST NOT look for a docker container. Instead, it MUST use a helper `check_internet_access()` to perform a socket check against `8.8.8.8:53`. Its color depends entirely on this check.
+3. **Given** the active docker collector, **When** evaluating the `UE` node, **Then** it MUST parse the most recent logs of the `srsgnb` container. If it successfully finds patterns like "RRC connected", "PDU session established", or an IMSI, it marks the UE node as `running`.
+4. **Given** the code implementation, **When** testing prior to commit, **Then** developers MUST print debug logs demonstrating simulated conditions: verifying gNB matches srsgnb, simulating internet loss (socket fail), and parsing a manually injected fake log line for the UE attach.
+
 ### Edge Cases
 
 - What happens if the network orchestration engine (container system) fails to start a service?
