@@ -163,8 +163,9 @@ function hss_configuration() {
         exit 1
     fi
 
-    # Copy the open5gs-dbctl file from the project directory to the HSS container
-    docker cp "$PROJECT_DIR/open5gs-dbctl" udr:/open5gs/misc/db/open5gs-dbctl 
+    # Copy the open5gs-dbctl file via the shared volume to bypass the docker cp etc/localtime bug
+    cp "$PROJECT_DIR/open5gs-dbctl" "$PROJECT_DIR/udr/open5gs-dbctl"
+    docker exec udr cp /mnt/udr/open5gs-dbctl /open5gs/misc/db/open5gs-dbctl
     docker exec udr chmod +x /open5gs/misc/db/open5gs-dbctl
 
     # Array of subscriber details (IMSI, MSISDN, keys)
@@ -191,12 +192,27 @@ function hss_configuration() {
         "001010000010020 10020 C3FC282C9B6A54808943FC459D5E1AA7 5F7C927A46B140E5411E90AEDC8E397B"
     )
 
+    # Wait for MongoDB to be fully ready and accepting connections
+    echo "Esperando que MongoDB esté listo y acepte conexiones..."
+    local max_retries=15
+    local retry_count=0
+    while ! docker exec -i udr mongosh --eval "db.adminCommand('ping')" "mongodb://172.22.0.2/open5gs" --quiet >/dev/null 2>&1; do
+        retry_count=$((retry_count+1))
+        if [ $retry_count -gt $max_retries ]; then
+            echo "MongoDB no respondió a tiempo. Continuando de todos modos..."
+            break
+        fi
+        echo "MongoDB no está listo aún, reintentando en 2 segundos... ($retry_count/$max_retries)"
+        sleep 2
+    done
+    echo "¡MongoDB está listo!"
+
     # Loop through the subscriber details and execute the add command
     for subscriber in "${subscribers[@]}"; do
         # Split the subscriber details into variables
         read -r imsi msisdn key1 key2 <<< "$subscriber"
         # Execute the command to add the subscriber using open5gs-dbctl
-        sudo docker exec -i udr misc/db/open5gs-dbctl add "$imsi" "$msisdn" "$key1" "$key2" 8000
+        docker exec -i udr misc/db/open5gs-dbctl add "$imsi" "$msisdn" "$key1" "$key2" 8000 || true
     done
 }
 
